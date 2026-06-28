@@ -115,35 +115,6 @@ a {
     }
 }
 
-#cart {
-    width: 80%;
-    margin: 40px auto;
-}
-
-#cart .card {
-    display: flex;
-    gap: 50px;
-    border: 2px solid rgb(28, 28, 69);;
-    border-radius: 20px;
-    padding: 30px;
-    box-shadow: 0px 6px 15px rgba(1, 1, 0, .3);
-}
-
-#cart.card img {
-    width: 40%;
-    max-width: 400px;
-}
-
-#cart .btn {
-    padding: 12px 25px;
-    border-radius: 10px;
-    background-color: rgb(28, 28, 69);
-    color: white;
-    margin-top: 10px;
-    margin-left: 2%;
-    font-size: 20px;
-}
-
 @media (max-width:700px) {
 
     #detailProduct .card {
